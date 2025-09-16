@@ -1,27 +1,18 @@
 package org.vodqa;
 
-import com.jayway.restassured.RestAssured;
-import com.jayway.restassured.http.ContentType;
-import com.jayway.restassured.path.json.JsonPath;
-import com.jayway.restassured.response.Response;
-import org.apache.http.HttpStatus;
+import io.restassured.http.ContentType;
+import io.restassured.path.json.JsonPath;
+import io.restassured.response.Response;
 import org.junit.Assert;
-import org.junit.Before;
 import org.junit.Test;
 
-
-import static com.jayway.restassured.RestAssured.get;
-import static com.jayway.restassured.RestAssured.given;
+import static io.restassured.RestAssured.get;
+import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.*;
 
-//command -  gradle test
+//command - gradle test
 
-public class RestAssuredTest {
-
-  @Before
-  public void setUp() {
-    RestAssured.baseURI = "http://localhost:9000";
-  }
+public class RestAssuredTest extends ApiTestBase {
 
   @Test
   public void testStatusCode() {
@@ -32,7 +23,7 @@ public class RestAssuredTest {
         get("/users").
     then().
         assertThat().
-        statusCode(HttpStatus.SC_OK);
+        statusCode(200);
   }
 
 
@@ -44,7 +35,7 @@ public class RestAssuredTest {
         get("/users").
     then().
         assertThat().
-        body("userId", hasItems(2, 3, 4)).log();
+        body("userId", hasItems(2, 3, 4));
   }
 
   @Test
@@ -86,7 +77,7 @@ public class RestAssuredTest {
         body("{\"userName\":\"Taylor\"}").
             put("/users/" + userId).
     then().
-        statusCode(HttpStatus.SC_OK).
+        statusCode(200).
         body("userName", equalTo("Taylor"));
 
   }
@@ -99,7 +90,7 @@ public class RestAssuredTest {
         when().
         delete("/users/" + userId).
     then().
-        statusCode(HttpStatus.SC_OK);
+        statusCode(200);
   }
 
   @Test
@@ -123,7 +114,7 @@ public class RestAssuredTest {
   public void testUsingJsonPath() {
     String json = get("/users/5").asString();
 
-    JsonPath jsonPath = new JsonPath(json).setRoot("location");
+    JsonPath jsonPath = new JsonPath(json).setRootPath("location");
     String state = jsonPath.getString("state");
     String city = jsonPath.getString("city");
     Assert.assertTrue(state.equals("California"));

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.vodqa.RestAssuredTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-09-16T10:26:29" hostname="cursor" time="0.391">
+  <properties/>
+  <testcase name="testResponseData" classname="org.vodqa.RestAssuredTest" time="0.275"/>
+  <testcase name="testDeleteRequest" classname="org.vodqa.RestAssuredTest" time="0.007"/>
+  <testcase name="testStatusCode" classname="org.vodqa.RestAssuredTest" time="0.006"/>
+  <testcase name="testUsingJsonPath" classname="org.vodqa.RestAssuredTest" time="0.016"/>
+  <testcase name="testPutRequest" classname="org.vodqa.RestAssuredTest" time="0.026"/>
+  <testcase name="testPostRequest" classname="org.vodqa.RestAssuredTest" time="0.018"/>
+  <testcase name="testGetRequest" classname="org.vodqa.RestAssuredTest" time="0.013"/>
+  <testcase name="testSimpleGetRequest" classname="org.vodqa.RestAssuredTest" time="0.027"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

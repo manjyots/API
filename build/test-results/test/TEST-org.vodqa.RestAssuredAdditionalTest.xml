@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.vodqa.RestAssuredAdditionalTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-09-16T10:26:28" hostname="cursor" time="0.647">
+  <properties/>
+  <testcase name="testSingleUserMatchesSchema" classname="org.vodqa.RestAssuredAdditionalTest" time="0.621"/>
+  <testcase name="testUsersListMatchesSchema" classname="org.vodqa.RestAssuredAdditionalTest" time="0.017"/>
+  <testcase name="testUnknownUserReturns404" classname="org.vodqa.RestAssuredAdditionalTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+</testsuite>
